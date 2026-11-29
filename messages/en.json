@@ -54,5 +54,19 @@
     "message": "Thank you<br></br>If you'd like to know more,<br></br>feel free to reach out.",
     "email": "Email",
     "github": "Github"
+  },
+  "Chat": {
+    "open": "Ask AI",
+    "close": "Close chat",
+    "panel": "Career AI chat",
+    "askAboutProject": "Ask about this project",
+    "projectQuestion": "What was your role in the “{title}” project, and what was the hardest part?",
+    "outroCta": "Ask the AI first",
+    "outroHint": "An AI answers questions about career and projects.",
+    "suggestions": {
+      "role": "What roles have you usually taken on?",
+      "strength": "Which technology are you most confident with?",
+      "team": "What kind of team would you like to work with?"
+    }
   }
 }
