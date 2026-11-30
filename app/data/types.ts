@@ -16,11 +16,12 @@ export interface Skill {
   blobUrl: string;
 }
 
+// A single highlight tile in the Intro section.
 export interface Intro {
   id: number;
-  title: string;
-  detail: string;
-  blobUrl: string | null;
+  value: string;
+  label: string;
+  context: string;
 }
 
 export interface Blog {
