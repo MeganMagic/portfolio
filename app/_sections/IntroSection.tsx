@@ -13,7 +13,7 @@ export default function IntroSection() {
       <SlideUpInView>
         <p className="section-eyebrow">{t("eyebrow")}</p>
         <h2 className="section-title !mb-4 md:!mb-5">{t("title")}</h2>
-        <p className="max-w-[640px] mx-auto text-center text-sm md:text-base font-normal leading-relaxed text-foreground/65 break-keep">
+        <p className="max-w-[720px] mx-auto text-center text-sm md:text-base font-normal leading-relaxed text-foreground/65 break-keep">
           {t.rich("description", { br: () => <br className="hidden md:block" /> })}
         </p>
 
@@ -24,7 +24,7 @@ export default function IntroSection() {
               className="indent-0 flex flex-col gap-1 px-5 py-5 md:py-6 rounded-xl border border-foreground/10 bg-foreground/[0.02] dark:bg-light/[0.03]"
             >
               <p className="text-2xl md:text-3xl font-bold text-primary tabular-nums whitespace-nowrap">{value}</p>
-              <p className="text-sm md:text-base font-semibold text-foreground">{label}</p>
+              <p className="text-sm md:text-base font-semibold text-foreground break-keep">{label}</p>
               <p className="text-xs font-normal text-foreground/45 break-keep">{context}</p>
             </li>
           ))}
