@@ -6,6 +6,8 @@ import { hasLocale, NextIntlClientProvider } from "next-intl";
 import { getMessages, getTranslations, setRequestLocale } from "next-intl/server";
 
 import ThemeScript from "@/_components/ThemeScript";
+import { ChatProvider } from "@/_components/chat/ChatProvider";
+import ChatWidget from "@/_components/chat/ChatWidget";
 import { routing, type Locale } from "@/i18n/routing";
 
 import type { Metadata } from "next";
@@ -60,7 +62,12 @@ export default async function LocaleLayout({ children, params }: LocaleLayoutPro
     <html lang={locale} suppressHydrationWarning>
       <body className={inter.className}>
         <ThemeScript />
-        <NextIntlClientProvider messages={messages}>{children}</NextIntlClientProvider>
+        <NextIntlClientProvider messages={messages}>
+          <ChatProvider>
+            {children}
+            <ChatWidget />
+          </ChatProvider>
+        </NextIntlClientProvider>
         <Analytics />
         <SpeedInsights />
       </body>

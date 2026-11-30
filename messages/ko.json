@@ -54,5 +54,19 @@
     "message": "감사합니다<br></br>더 궁금한 점이 있다면<br></br>편하게 연락주세요",
     "email": "이메일",
     "github": "Github"
+  },
+  "Chat": {
+    "open": "AI에게 물어보기",
+    "close": "채팅 닫기",
+    "panel": "커리어 AI 채팅",
+    "askAboutProject": "이 프로젝트에 대해 물어보기",
+    "projectQuestion": "‘{title}’ 프로젝트에서 맡은 역할과 가장 어려웠던 점이 궁금해요.",
+    "outroCta": "AI에게 먼저 물어보기",
+    "outroHint": "경력과 프로젝트에 대해 AI가 대신 답해드려요.",
+    "suggestions": {
+      "role": "주로 어떤 역할을 맡아왔나요?",
+      "strength": "가장 자신 있는 기술은 무엇인가요?",
+      "team": "어떤 팀에서 일하고 싶나요?"
+    }
   }
 }

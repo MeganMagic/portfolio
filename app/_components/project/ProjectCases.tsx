@@ -7,6 +7,7 @@ import cn from "classnames";
 import { AnimatePresence, motion } from "framer-motion";
 import Link from "next/link";
 
+import AskAboutProjectButton from "@/_components/chat/AskAboutProjectButton";
 import type { ProjectCase } from "@/data/types";
 
 interface ProjectCasesProps {
@@ -98,6 +99,8 @@ const ProjectCases = ({ cases }: ProjectCasesProps) => {
                         ))}
                       </div>
                     )}
+
+                    <AskAboutProjectButton title={title} />
                   </div>
                 </motion.div>
               )}
